@@ -1,8 +1,8 @@
-Bem-vindo ao Santos Hacker Clube!
+# Bem-vindo ao Santos Hacker Clube!
 
 Somos um grupo de pessoas, entusiastas do conhecimento e tecnologia livre. 
 
-Estamos em fase de construção de nosso Hacker Space dentro do [http://labsantista.procomum.org/gt-cultura-hacker/](LabXs)
+Estamos em fase de construção de nosso Hacker Space dentro do [LabXs (Labsantista)](http://labsantista.procomum.org/gt-cultura-hacker/)
 
 Nos conheça um pouco:
 
