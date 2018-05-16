@@ -6,6 +6,6 @@ Estamos em fase de construção de nosso Hacker Space dentro do [LabXs (Labsanti
 
 Nos conheça um pouco:
 
-* [Regimento Interno](https://github.com/santos-hacker-clube/wiki-dev/wiki/Regimento-Interno)
+* [Regimento Interno - Beta](https://github.com/santos-hacker-clube/wiki-dev/wiki/Regimento-Interno)
 
 
