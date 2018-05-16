@@ -1,5 +1,3 @@
-# Regimento Interno
-
 ## Uso do espaço e equipamentos
 1. O uso do espaço será irrestrito durante as atividades abertas ao público em geral.
 2. O uso do espaço e dos equipamentos nele contido são de uso exclusivo dos membros do Santos Hacker Clube.
